@@ -1,7 +1,7 @@
 # Rimay: traductor de Lengua de Señas Ecuatoriana
 
 Rimay traduce frases de Lengua de Señas Ecuatoriana (LSEC) a texto y voz con visión por computadora, para que una persona sorda y una oyente puedan conversar sin intérprete.
-Fue mi proyecto de titulación en el Instituto Superior Tecnológico del Azuay, aprobado con nota sobresaliente en septiembre de 2026.
+Fue mi proyecto de titulación en el Instituto Superior Tecnológico del Azuay (julio a septiembre de 2026), aprobado con nota sobresaliente en septiembre de 2026.
 
 > Este repositorio es una vitrina pública. El código fuente vive en repositorios privados de la organización del proyecto.
 
