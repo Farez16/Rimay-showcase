@@ -30,6 +30,8 @@ Fue mi proyecto de titulación en el Instituto Superior Tecnológico del Azuay (
 
 ## Arquitectura
 
+Arquitectura de servicios independientes: backend en Spring Boot y servicio de IA en Python, desplegados en contenedores con Docker Compose. Si el servicio de IA falla, el resto del sistema sigue funcionando.
+
 ```mermaid
 flowchart LR
     W[Web Angular] --> B[Backend Spring Boot]
