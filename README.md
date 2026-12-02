@@ -41,16 +41,16 @@ flowchart LR
 
 **Stack:** Java 21 · Spring Boot 4.1 · PostgreSQL · MinIO · WebSocket/WebRTC · Angular 21 · Flutter 3.44 · Python 3.11 · MediaPipe 0.10.8 · TensorFlow 2.15 · Docker Compose
 
-Se despliega con Docker Compose en un servidor propio.
+Se despliega con Docker Compose y Cloudflare Tunnel en mi servidor.
 
 ## Mi rol
 
 Tuve la idea original y fui **Scrum Master** de un equipo de 3 personas. Me encargué del **backend en Java/Spring Boot**:
 
 - APIs REST e inicio de sesión con Google y con correo (JWT).
-- Integración con el microservicio de IA en Python.
+- Integración con el servicio de IA en Python.
 - Salas en tiempo real por WebSocket.
-- Almacenamiento de muestras y modelos en MinIO, y despliegue con Docker Compose.
+- Almacenamiento de muestras y modelos en MinIO, y despliegue con Docker Compose y Cloudflare Tunnel en mi servidor.
 - Menos falsos positivos del reconocimiento: un filtro de presencia de manos en el servicio de IA y la deduplicación de señas sostenidas en el backend.
 
 ## Equipo
