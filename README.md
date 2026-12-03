@@ -5,6 +5,12 @@ Fue mi proyecto de titulación en el Instituto Superior Tecnológico del Azuay (
 
 > Este repositorio es una vitrina pública. El código fuente vive en repositorios privados de la organización del proyecto.
 
+## Demo en video
+
+[![Demo de Rimay: traducción de LSEC en vivo en una sala virtual](docs/demo-video.jpg)](https://youtu.be/5SCnO027rN4)
+
+Traducción en vivo en la sala virtual, estudio de captura, modelo de IA y panel de administración (2:25). Los rostros y los datos personales están difuminados.
+
 ## Capturas
 
 > Las capturas son de un entorno local con datos de prueba (usuarios y conversaciones ficticios). En ellas el reconocimiento de señas aparece **pausado** porque el modelo entrenado no está incluido en los repositorios. La "cámara" muestra dibujos de manos o la escena de prueba del emulador, no a personas reales.
